@@ -8,4 +8,8 @@ public interface LibreriaService {
     List<Libro> getAll();
 
     String pubblica(Libro libro);
+
+    String removeByCodice(int codice);
+
+    String viewLibro(int codice);
 }

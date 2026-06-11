@@ -15,10 +15,13 @@ public class LibreriaController {
     LibreriaService libreriaService;
 
     @GetMapping("/scaffale")
-
-    public List<Libro> getAll(){
-
+    public List<Libro> getAll() {
         return libreriaService.getAll();
+    }
+
+    @GetMapping("/ricerca-libro/{codice}")
+    public String viewLibro(@PathVariable int codice) {
+        return libreriaService.viewLibro(codice);
     }
 
     @PostMapping("/nuovo-libro")
@@ -26,4 +29,10 @@ public class LibreriaController {
         return libreriaService.pubblica(libro);
     }
 
+    @GetMapping("/rimuovi-libro/{codice}")
+    public String removeByCodice(@PathVariable int codice) {
+        return libreriaService.removeByCodice(codice);
+    }
 }
+
+
