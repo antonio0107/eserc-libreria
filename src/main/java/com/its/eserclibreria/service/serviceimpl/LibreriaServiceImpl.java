@@ -78,7 +78,7 @@ public class LibreriaServiceImpl implements LibreriaService {
         if(codice > 0){
             for(Libro libroLista : libri) {
                 if (libroLista.getCodice() == codice) {
-                    
+
                     msg = "Libro codice= " + libroLista.getCodice() + " trovato in lista :" + "\n Titolo) " + libroLista.getNome() + ", " + "\n Autore) " + libroLista.getAutore();
                 }else msg="Codice inserito non esistente.";
             }
